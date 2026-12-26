@@ -39,3 +39,6 @@ Random Forest Classifier
 
 ## Author
 Bhargav
+## Confusion Matrix
+
+The following graph shows the model's classification performance.

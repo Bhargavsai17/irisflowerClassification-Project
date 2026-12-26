@@ -65,6 +65,7 @@ sns.heatmap(
 plt.xlabel("Predicted Species")
 plt.ylabel("Actual Species")
 plt.title("Iris Flower Classification")
+plt.savefig("confusion_matrix.png")
 plt.show()
 
 # 11. Test with a new flower
